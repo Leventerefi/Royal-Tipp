@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>👑💎 Royal Tipp 💎👑</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+.background{
+    position:fixed;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}
+
+.light{
+    position:absolute;
+    width:5px;
+    height:5px;
+    background:gold;
+    border-radius:50%;
+    box-shadow:0 0 15px gold;
+    animation:fly 10s linear infinite;
+}
+
+@keyframes fly{
+    from{
+        transform:translateY(110vh);
+    }
+    to{
+        transform:translateY(-10vh) translateX(200px);
+    }
+}
+
+.diamond{
+    position:absolute;
+    font-size:28px;
+    animation:diamond 15s linear infinite;
+}
+
+@keyframes diamond{
+    from{
+        transform:translateY(110vh) rotate(0deg);
+    }
+    to{
+        transform:translateY(-10vh) rotate(360deg);
+    }
+}
+
+header{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.logo{
+    font-size:65px;
+    color:gold;
+    text-shadow:0 0 25px gold;
+    font-weight:bold;
+}
+
+.subtitle{
+    margin-top:15px;
+    color:#ddd;
+    font-size:22px;
+}
+
+.hero{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+    padding:80px 30px;
+    text-align:center;
+    border-radius:25px;
+    border:2px solid gold;
+    background:
+    linear-gradient(
+    135deg,
+    rgba(255,215,0,.08),
+    rgba(255,255,255,.03));
+    box-shadow:0 0 40px rgba(255,215,0,.25);
+}
+
+.hero h1{
+    font-size:65px;
+    color:gold;
+    text-shadow:0 0 20px gold;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:22px;
+}
+
+.packages{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    padding:80px 20px;
+}
+
+.card{
+    width:320px;
+    background:rgba(255,255,255,.05);
+    border:1px solid gold;
+    border-radius:20px;
+    padding:30px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px gold;
+}
+
+.card h2{
+    color:gold;
+    margin-bottom:15px;
+}
+
+.price{
+    font-size:38px;
+    color:#59e3ff;
+    margin-bottom:20px;
+}
+
+.card ul{
+    list-style:none;
+}
+
+.card li{
+    margin:12px 0;
+}
+
+.btn{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:gold;
+    color:black;
+    font-weight:bold;
+    padding:12px;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+.section{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.section h1{
+    color:gold;
+    margin-bottom:40px;
+    font-size:45px;
+}
+
+.winners{
+    max-width:900px;
+    margin:auto;
+}
+
+.win-card{
+    margin:20px 0;
+    padding:25px;
+    border:1px solid gold;
+    border-radius:15px;
+    background:rgba(255,255,255,.04);
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.stat{
+    width:250px;
+    padding:30px;
+    border:1px solid gold;
+    border-radius:15px;
+    background:rgba(255,255,255,.05);
+}
+
+.stat h2{
+    color:gold;
+    font-size:45px;
+}
+
+.contact{
+    text-align:center;
+    padding:80px 20px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#999;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="background" id="background"></div>
+
+<header>
+    <div class="logo">👑💎 Royal Tipp 💎👑</div>
+    <div class="subtitle">
+        Exkluzív sportfogadási tippek • VIP közösség • Prémium elemzések
+    </div>
+</header>
+
+<div class="hero">
+    <h1>🏆💎👑 ROYAL WINNERS 👑💎🏆</h1>
+    <p>
+        Csatlakozz a Royal Tipp közösségéhez és szerezd meg a napi prémium tippeket!
+    </p>
+</div>
+
+<section class="packages">
+
+<div class="card">
+    <h2>💎 VIP Csomag</h2>
+    <div class="price">4 990 Ft</div>
+    <ul>
+        <li>✔ Napi tippek</li>
+        <li>✔ Kombinált szelvények</li>
+        <li>✔ VIP csoport</li>
+    </ul>
+    <a href="#" class="btn">Megrendelem</a>
+</div>
+
+<div class="card">
+    <h2>👑 Prémium</h2>
+    <div class="price">9 990 Ft</div>
+    <ul>
+        <li>✔ Magas oddsok</li>
+        <li>✔ Részletes elemzés</li>
+        <li>✔ Extra tippek</li>
+    </ul>
+    <a href="#" class="btn">Megrendelem</a>
+</div>
+
+<div class="card">
+    <h2>🏆 Royal Elite</h2>
+    <div class="price">19 990 Ft</div>
+    <ul>
+        <li>✔ Minden prémium tipp</li>
+        <li>✔ VIP támogatás</li>
+        <li>✔ Kiemelt hozzáférés</li>
+    </ul>
+    <a href="#" class="btn">Megrendelem</a>
+</div>
+
+</section>
+
+<section class="section">
+
+<h1>🔥 Legutóbbi Nyertes Tippek 🔥</h1>
+
+<div class="winners">
+
+<div class="win-card">
+🏆 Manchester City győzelem — Odds: 1.82
+</div>
+
+<div class="win-card">
+🏆 Over 2.5 gól — Odds: 2.15
+</div>
+
+<div class="win-card">
+🏆 Mindkét csapat szerez gólt — Odds: 1.95
+</div>
+
+<div class="win-card">
+🏆 Kombi szelvény — Odds: 4.85
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h1>📈 Statisztikák 📈</h1>
+
+<div class="stats">
+
+<div class="stat">
+<h2>87%</h2>
+<p>Találati arány</p>
+</div>
+
+<div class="stat">
+<h2>500+</h2>
+<p>Nyertes tipp</p>
+</div>
+
+<div class="stat">
+<h2>1000+</h2>
+<p>Tag</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h1 style="color:gold;">📞 Kapcsolat</h1>
+
+<br>
+
+<p>Instagram: @royaltipp</p>
+<p>Telegram: @royaltippvip</p>
+<p>Email: info@royaltipp.hu</p>
+
+</section>
+
+<footer>
+© 2026 Royal Tipp 👑💎
+</footer>
+
+<script>
+
+const bg=document.getElementById("background");
+
+for(let i=0;i<60;i++){
+
+let light=document.createElement("div");
+light.className="light";
+
+light.style.left=Math.random()*100+"%";
+light.style.animationDuration=(5+Math.random()*8)+"s";
+
+bg.appendChild(light);
+}
+
+for(let i=0;i<25;i++){
+
+let d=document.createElement("div");
+
+d.className="diamond";
+d.innerHTML="💎";
+
+d.style.left=Math.random()*100+"%";
+d.style.animationDuration=(8+Math.random()*12)+"s";
+
+bg.appendChild(d);
+}
+
+</script>
+
+</body>
+</html>
